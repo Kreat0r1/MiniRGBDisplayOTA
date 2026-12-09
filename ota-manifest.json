@@ -1,10 +1,10 @@
 ﻿{
   "variants": {
     "mini-rgb-display-esp32-v1": {
-      "version": "3.1.123",
-      "url":     "https://raw.githubusercontent.com/Kreat0r1/MiniRGBDisplayOTA/main/firmware-3.1.123.bin",
-      "sig_url": "https://raw.githubusercontent.com/Kreat0r1/MiniRGBDisplayOTA/main/firmware-3.1.123.bin.sig",
-      "sha256":  "d7c320cf38b1a833378c4af656ddd7d1123fc7a46fba0639bae738a5e6b75c90"
+      "version": "3.1.124",
+      "url":     "https://raw.githubusercontent.com/Kreat0r1/MiniRGBDisplayOTA/main/firmware-3.1.124.bin",
+      "sig_url": "https://raw.githubusercontent.com/Kreat0r1/MiniRGBDisplayOTA/main/firmware-3.1.124.bin.sig",
+      "sha256":  "b662530b22993319aabac1d1e0c2e3fe25177fa3998962705d55d34bcd20c549"
     }
   }
 }
